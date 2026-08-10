@@ -1,0 +1,4 @@
+The Eiffel Tower is located in Paris, France.
+It was constructed from 1887 to 1889 as the centerpiece of the 1889 World's Fair.
+Gustave Eiffel's company designed and built the tower.
+It stands 330 meters tall and is one of the most recognizable structures in the world.
